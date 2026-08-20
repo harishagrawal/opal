@@ -1,0 +1,239 @@
+[
+  {
+    "q": "London",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "New York",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Paris,FR",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "37.7749,-122.4194",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Tokyo",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "São Paulo",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "München",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Delhi,IN",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Sydney,AU",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Cairo,EG",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Toronto,CA",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "q": "Johannesburg,ZA",
+    "statusCode": 200,
+    "scenario": "Ok"
+  },
+  {
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": 123,
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": true,
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": 45.67,
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": [
+      "Los Angeles",
+      "San Francisco"
+    ],
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": {
+      "city": "Boston"
+    },
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": "91.0000,181.0000",
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": "Atlantisopolis-XYZ",
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": [
+      "City1",
+      "City2",
+      "City3",
+      "City4",
+      "City5",
+      "City6",
+      "City7",
+      "City8",
+      "City9",
+      "City10",
+      "City11",
+      "City12",
+      "City13",
+      "City14",
+      "City15",
+      "City16",
+      "City17",
+      "City18",
+      "City19",
+      "City20",
+      "City21",
+      "City22",
+      "City23",
+      "City24",
+      "City25",
+      "City26",
+      "City27",
+      "City28",
+      "City29",
+      "City30",
+      "City31",
+      "City32",
+      "City33",
+      "City34",
+      "City35",
+      "City36",
+      "City37",
+      "City38",
+      "City39",
+      "City40",
+      "City41",
+      "City42",
+      "City43",
+      "City44",
+      "City45",
+      "City46",
+      "City47",
+      "City48",
+      "City49",
+      "City50",
+      "City51",
+      "City52",
+      "City53",
+      "City54",
+      "City55"
+    ],
+    "statusCode": 400,
+    "scenario": "Error code 1003: Parameter 'q' not provided.<br />Error code 1005: API request url is invalid.<br />Error code 1006: No location found matching parameter 'q'<br />Error code 9000: Json body passed in bulk request is invalid. Please make sure it is valid json with utf-8 encoding.<br />Error code 9001: Json body contains too many locations for bulk request. Please keep it below 50 in a single request.<br />Error code 9999: Internal application error."
+  },
+  {
+    "q": "Berlin,DE",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Chicago,US",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Hong Kong",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Singapore",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Bangkok,TH",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Los Angeles,US",
+    "statusCode": 401,
+    "scenario": "Error code 1002: API key not provided.<br />Error code 2006: API key provided is invalid"
+  },
+  {
+    "q": "Oslo,NO",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  },
+  {
+    "q": "Helsinki,FI",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  },
+  {
+    "q": "Reykjavik,IS",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  },
+  {
+    "q": "Wellington,NZ",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  },
+  {
+    "q": "Santiago,CL",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  },
+  {
+    "q": "Lima,PE",
+    "statusCode": 403,
+    "scenario": "Error code 2007: API key has exceeded calls per month quota.<br />Error code 2008: API key has been disabled.<br />Error code 2009: API key does not have access to the resource. Please check pricing page for what is allowed in your API subscription plan."
+  }
+]
